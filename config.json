@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsdalculate",
+        "uuid": 11033442,
+        "checksum": "lmlzuq9"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
